@@ -1,3 +1,9 @@
+## Live Demo
+
+Try IntelliHire AI here:
+
+https://intellihire-ai-5uhshpwx4f66t3rkxzz3bh.streamlit.app
+
 # IntelliHire AI – Smart Resume Screening & Job Recommendation System
 
 ## Overview
